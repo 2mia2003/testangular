@@ -1,0 +1,17 @@
+ <app-add-product (produitAjoute)="ajouterProduit($event)"></app-add-product>
+
+<h2>Liste des Produits</h2>
+
+<div>
+  @for (p of products; track $index) {
+    <div class="produit">
+      <h3>{{ p.name.toUpperCase() }}</h3>
+
+      <p>Date de création : {{ p.date | date:'dd/MM/yyyy' }}</p>
+
+      <button [routerLink]="['/products', p.id]">
+        Voir détails
+      </button>
+    </div>
+  }
+</div>

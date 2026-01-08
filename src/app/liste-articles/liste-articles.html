@@ -1,0 +1,14 @@
+<p>liste-articles works!</p>
+<button (click)="get_article()">rafraichir</button>
+<br>
+<br>
+<button (click)="add_article()"> add article </button>
+<ol>
+    @for (one_Article of les_article; track $index) {
+        <li>
+             {{one_Article.id_categorie}}
+             {{one_Article.titre}}
+        </li>
+    }
+    
+</ol>

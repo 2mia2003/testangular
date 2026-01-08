@@ -1,0 +1,66 @@
+ /* Conteneur principal de la section héro */
+.home-hero {
+  width: 100%;
+  height: 80vh;
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Zone de texte centrale */
+.home-content {
+  max-width: 600px;
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 0.7s ease;
+}
+
+/* Titre */
+.home-content h1 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+/* Paragraphe */
+.home-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+/* Bouton */
+.home-content button {
+  padding: 12px 25px;
+  background: #ffae00;
+  color: #222;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.25s ease;
+}
+
+/* Effet hover */
+.home-content button:hover {
+  background: #ffcc33;
+  transform: scale(1.05);
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

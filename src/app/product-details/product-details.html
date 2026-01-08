@@ -1,0 +1,14 @@
+<p>product-details works!</p>
+@if (produitSelectionne) {
+  <h2>Détails du produit</h2>
+
+  <p><strong>ID :</strong> {{ produitSelectionne.id }}</p>
+  <p><strong>Nom :</strong> {{ produitSelectionne.name.toUpperCase() }}</p>
+  <p><strong>Prix :</strong> {{ produitSelectionne.price }} FCFA</p>
+  <p><strong>Date :</strong> {{ produitSelectionne.date | date:'dd/MM/yyyy' }}</p>
+
+  <button (click)="retourListe()">Retour</button>
+} @else {
+  <p>Produit introuvable.</p>
+  <button (click)="retourListe()">Retour</button>
+}

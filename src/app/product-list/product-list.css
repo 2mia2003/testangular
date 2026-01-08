@@ -1,0 +1,72 @@
+ /* Conteneur global */
+:host {
+  display: block;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* Formulaire d’ajout */
+app-add-product {
+  display: block;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  margin-bottom: 25px;
+}
+
+/* Titre de la liste */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #444;
+  font-size: 22px;
+}
+
+/* Chaque produit */
+.produit {
+  border: 1px solid #e2e2e2;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+/* Effet hover */
+.produit:hover {
+  transform: scale(1.02);
+}
+
+/* Titre du produit */
+.produit h3 {
+  margin: 0 0 10px 0;
+  color: #222;
+  font-size: 20px;
+}
+
+/* Texte */
+.produit p {
+  margin: 6px 0;
+  color: #555;
+}
+
+/* Bouton */
+.produit button {
+  padding: 8px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 10px;
+}
+
+/* Effet hover bouton */
+.produit button:hover {
+  background: #0056b3;
+}
